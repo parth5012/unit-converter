@@ -1,0 +1,27 @@
+.head{
+    background-color: #5f3bfe;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+}
+.input{
+    background-color: #5f3bfe;
+    border: 2px solid #8360ff;
+    color: white;
+    height: 30px;
+    width: 50px;
+    margin: 5px auto;
+}
+h1{
+    font-size: medium;
+    font-weight: bold;
+}
+.btn{
+    width: 75px;
+    margin: 10px auto;
+    padding: 10px;
+    height: 3%;
+    border: none;
+    border-radius: 5px;
+}
